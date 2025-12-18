@@ -7,6 +7,5 @@ a = datetime.now()
 if __name__ == "__main__":
     print("Начинаем проверку импортов")
     print(f"Сегодня: {a: %d.%m.%Y}")
-
     calculate_salary()
     get_employees()
